@@ -1,5 +1,7 @@
 # Welcome to the SigurdsEpicAdventureStuff wiki!#
+
 ## Items:#
+
 ### Mystery Potions:#
 
 * Drinkable potions
@@ -9,6 +11,8 @@
 * Found in randomly generated dungeon chests.
 
 ## Other:#
+
 ### Configuration:#
+
 * maxEffects: Maximum how many different effects a mystery potion can potentially have.
 * tries: How many times the procedure for adding effects for a potion is ran.
