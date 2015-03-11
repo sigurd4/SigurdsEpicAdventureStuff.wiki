@@ -1,11 +1,13 @@
 # Welcome to the SigurdsEpicAdventureStuff wiki!#
 ## Items:#
 ### Mystery Potions:#
+
 * Drinkable potions
 * Give different random effects that vary from world to world and from person to person.
 * You have no idea what effects it will have until you have drunk one of the specific type.
 * Flashes in all the colours of the rainbow! :D
 * Found in randomly generated dungeon chests.
+
 ## Other:#
 ### Configuration:#
 * maxEffects: Maximum how many different effects a mystery potion can potentially have.
