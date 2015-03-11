@@ -1,5 +1,7 @@
 # Welcome to the SigurdsEpicAdventureStuff wiki!#
 
+There isn't much stuff for now, but don't worry! More content is to come! :)
+
 ## Items:#
 
 ### Mystery Potions:#
