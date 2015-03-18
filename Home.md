@@ -32,5 +32,7 @@ There isn't much stuff for now, but don't worry! More content is to come! :)
 
 ### Configuration:#
 
-* maxEffects: Maximum how many different effects a mystery potion can potentially have.
-* tries: How many times the procedure for adding effects for a potion is ran.
+* maxEffects(float): Maximum how many different effects a mystery potion can potentially have.
+* tries(integer): How many times the procedure for adding effects for a potion is ran.
+* slashMultiple(boolean): Wether or not the special swords can slash more than one enemy in one swing.
+* slashLenght(float): The lenght of the slash is multiplied with this value.
